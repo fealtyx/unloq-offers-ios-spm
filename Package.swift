@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
           name: "UnloqOffers",
-          url: "https://sdk.useunloq.com/ios/swift/UnloqOffers/2.9.3/UnloqOffers.xcframework.zip",
-          checksum: "c6adfcbcc7d99864aa26fd297d39975003a23c3de2e75a8c8e7ac0d83eb750c8"
+          url: "https://sdk.useunloq.com/ios/swift/UnloqOffers/2.9.4/UnloqOffers.xcframework.zip",
+          checksum: "386060446f599f10f54e92b88f3f2a19e997cddfd7ea4b9073ec95100fa182b9"
       ),
       .binaryTarget(
           name: "UnloqOffersCore",
