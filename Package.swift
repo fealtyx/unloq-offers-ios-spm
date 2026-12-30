@@ -16,13 +16,13 @@ let package = Package(
     targets: [
         .binaryTarget(
           name: "UnloqOffers",
-          url: "https://sdk.useunloq.com/ios/swift/UnloqOffers/2.9.5/UnloqOffers.xcframework.zip",
-          checksum: "b3da9eed8d93e9c0a8ef2626b5d4916e6252e388671987a53f06583f33993b09"
+          url: "https://sdk.useunloq.com/ios/swift/UnloqOffers/2.9.6/UnloqOffers.xcframework.zip",
+          checksum: "1572a793b45282b3085082f9fd022161c35ee715bd7df75cd9ee1c48103a372f"
       ),
       .binaryTarget(
           name: "UnloqOffersCore",
-          url: "https://sdk.useunloq.com/kmp/core/UnloqOffersCoreDynamic/1.8.1/UnloqOffersCore.xcframework.zip",
-          checksum: "fb00844b4da60498d50268961638913cd848336f874ac026fab1c552bbadbeb3"
+          url: "https://sdk.useunloq.com/kmp/core/UnloqOffersCoreDynamic/1.8.2/UnloqOffersCore.xcframework.zip",
+          checksum: "a0c77a8310d70604874c46d33c9ba02ac6a15e63958ae81ccc4ae541cb14a29a"
       )
     ]
 )
